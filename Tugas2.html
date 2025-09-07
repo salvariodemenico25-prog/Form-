@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Latihan HTML</title>
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: black;
+            font-family: "Press Start 2P", "consolas", "sans-serif";
+            color: rgb(0, 255, 102);
+            }
+        button {
+            background-color: grey;
+            color: rgb(0, 255, 102);
+            border-radius: 5px;
+            width: 80px;
+            height: 35px;
+            margin: 5px;
+            }
+        fieldset {
+            background-color: grey;
+            border-radius: 5px;
+            border: 2px solid, rgb(166, 0, 255);
+            margin-bottom: 15px;
+
+            }
+        legend {
+            color: rgb(0, 255, 102);
+            }
+
+
+    </style>
+    </head>
+<body>
+
+
+    <form action="action_page.php" method="post">
+
+        <fieldset>
+            <legend>Akun</legend>
+                <table>
+                    <tr>
+                        <td><label for="uname">Username:</label></td>
+                        <td><input type="text" id="uname" name="username" placeholder="Insert your name" required></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="pass">Password:</label></td>
+                        <td><input type="password" id="pass" name="password" maxlength="12" placeholder="Insert your password" required></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="confpass">Konfirmasi Password:</label></td>
+                        <td><input type="password" id="confpass" name="confirmpassword"     required></td>
+                    </tr>
+
+                </table>
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Data</legend>
+                <table>
+                    <tr>
+                        <td><label for="name">Name:</label></td>
+                        <td><input type="text" id="name" name="name" placeholder="Insert your name" required></td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="jenis">Jenis Kelamin:</label></td>
+                        <td>
+                            <input type="radio" id="pria" name="jenis" value="pria"> <label for="pria">Pria</label>
+                        <!-- --------------------- -->
+                            <input type="radio" id="perempuan" name="jenis" value="perempuan"> <label for="perempuan">Perempuan</label>
+                            <br>
+                            <br>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="title">Informasi Yang Disukai:</label></td>
+                        <td>
+                            <input type="radio" id="Orga" name="title" value="Orga"> <label for="Orga">Olahraga</label><br>
+                            <!-- -------------- -->
+                            <input type="radio" id="travel" name="title" value="travel"> <label for="travel">Traveling</label><br>
+                            <!-- -------------- -->
+                            <input type="radio" id="kesehatan" name="title" value="kesehatan"> <label for="kesehatan">Kesehatan</label>
+                        </td>
+                    </tr>
+                </table>
+        </fieldset>
+
+
+        <div style="text-align:center;">
+            <button type="submit">Daftar</button>
+            <button type="reset">Reset</button>
+        </div>
+
+
+    </form>
+
+
+</body>
+</html>
